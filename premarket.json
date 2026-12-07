@@ -1,31 +1,31 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "indicators": {
     "tpex_weekly_macd": {
       "status": "ok",
       "state": "綠柱縮短",
-      "confirmed_trend": "持續下降",
-      "weeks_in_confirmed_trend": 7,
-      "unconfirmed_signal": true,
-      "confirmed_weeks_available": 71
+      "confirmed_trend": "由降轉升",
+      "weeks_in_confirmed_trend": 1,
+      "unconfirmed_signal": false,
+      "confirmed_weeks_available": 72
     },
     "tpex_daily_macd": {
       "status": "ok",
-      "state": "紅柱增長",
-      "days_in_state": 5,
-      "histogram_today": 6.72081901460205,
-      "histogram_prev": 6.348867651159356,
-      "confirmed_days_available": 308
+      "state": "紅柱縮短",
+      "days_in_state": 6,
+      "histogram_today": 5.648079360141303,
+      "histogram_prev": 6.72081901460205,
+      "confirmed_days_available": 309
     },
     "taiex_monthly_ma": {
       "status": "ok",
-      "state": "持續上升",
-      "days_in_state": 2
+      "state": "由升轉降",
+      "days_in_state": 1
     },
     "tpex_monthly_ma": {
       "status": "ok",
-      "state": "持續上升",
-      "days_in_state": 2
+      "state": "由升轉降",
+      "days_in_state": 1
     }
   },
   "top20": [
@@ -46,25 +46,9 @@
       "is_new_entry_top20": false
     },
     {
-      "code": "2308",
-      "name": "台達電",
-      "rank": 3,
-      "group_custom": "電源管理",
-      "group_official": "電子零組件業",
-      "is_new_entry_top20": false
-    },
-    {
-      "code": "3037",
-      "name": "欣興",
-      "rank": 4,
-      "group_custom": "ABF載板",
-      "group_official": "電子零組件業",
-      "is_new_entry_top20": false
-    },
-    {
       "code": "6213",
       "name": "聯茂",
-      "rank": 5,
+      "rank": 3,
       "group_custom": "CCL",
       "group_official": "電子零組件業",
       "is_new_entry_top20": false
@@ -72,7 +56,7 @@
     {
       "code": "2383",
       "name": "台光電",
-      "rank": 6,
+      "rank": 4,
       "group_custom": "CCL",
       "group_official": "電子零組件業",
       "is_new_entry_top20": false
@@ -80,25 +64,41 @@
     {
       "code": "3661",
       "name": "世芯-KY",
+      "rank": 5,
+      "group_custom": "IC/IP設計",
+      "group_official": "半導體業",
+      "is_new_entry_top20": false
+    },
+    {
+      "code": "2308",
+      "name": "台達電",
+      "rank": 6,
+      "group_custom": "電源管理",
+      "group_official": "電子零組件業",
+      "is_new_entry_top20": false
+    },
+    {
+      "code": "3443",
+      "name": "創意",
       "rank": 7,
       "group_custom": "IC/IP設計",
       "group_official": "半導體業",
       "is_new_entry_top20": false
     },
     {
-      "code": "3443",
-      "name": "創意",
+      "code": "2408",
+      "name": "南亞科",
       "rank": 8,
-      "group_custom": "IC/IP設計",
+      "group_custom": "記憶體",
       "group_official": "半導體業",
       "is_new_entry_top20": false
     },
     {
-      "code": "1303",
-      "name": "南亞",
+      "code": "2327",
+      "name": "國巨*",
       "rank": 9,
-      "group_custom": "CCL",
-      "group_official": "塑膠工業",
+      "group_custom": "被動元件",
+      "group_official": "電子零組件業",
       "is_new_entry_top20": false
     },
     {
@@ -110,83 +110,83 @@
       "is_new_entry_top20": false
     },
     {
-      "code": "6274",
-      "name": "台燿",
+      "code": "1303",
+      "name": "南亞",
       "rank": 11,
       "group_custom": "CCL",
-      "group_official": "電子零組件業",
+      "group_official": "塑膠工業",
       "is_new_entry_top20": false
     },
     {
-      "code": "2408",
-      "name": "南亞科",
+      "code": "6669",
+      "name": "緯穎",
       "rank": 12,
-      "group_custom": "記憶體",
-      "group_official": "半導體業",
-      "is_new_entry_top20": false
+      "group_custom": "伺服器ODM",
+      "group_official": "電腦及週邊設備業",
+      "is_new_entry_top20": true
     },
     {
-      "code": "3189",
-      "name": "景碩",
+      "code": "3037",
+      "name": "欣興",
       "rank": 13,
       "group_custom": "ABF載板",
-      "group_official": "半導體業",
-      "is_new_entry_top20": false
-    },
-    {
-      "code": "2327",
-      "name": "國巨*",
-      "rank": 14,
-      "group_custom": "被動元件",
       "group_official": "電子零組件業",
       "is_new_entry_top20": false
     },
     {
-      "code": "3711",
-      "name": "日月光投控",
-      "rank": 15,
-      "group_custom": "封裝測試",
-      "group_official": "半導體業",
+      "code": "7765",
+      "name": "中華資安",
+      "rank": 14,
+      "group_custom": "資安",
+      "group_official": "數位雲端",
       "is_new_entry_top20": true
     },
     {
       "code": "2368",
       "name": "金像電",
-      "rank": 16,
+      "rank": 15,
       "group_custom": "PCB",
       "group_official": "電子零組件業",
       "is_new_entry_top20": false
     },
     {
-      "code": "5274",
-      "name": "信驊",
+      "code": "3017",
+      "name": "奇鋐",
+      "rank": 16,
+      "group_custom": "散熱原件",
+      "group_official": "電腦及週邊設備業",
+      "is_new_entry_top20": true
+    },
+    {
+      "code": "3711",
+      "name": "日月光投控",
       "rank": 17,
-      "group_custom": "IC/IP設計",
+      "group_custom": "封裝測試",
+      "group_official": "半導體業",
+      "is_new_entry_top20": false
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "rank": 18,
+      "group_custom": "晶圓代工",
       "group_official": "半導體業",
       "is_new_entry_top20": true
     },
     {
-      "code": "1802",
-      "name": "台玻",
-      "rank": 18,
-      "group_custom": null,
-      "group_official": "玻璃陶瓷",
-      "is_new_entry_top20": false
-    },
-    {
-      "code": "8046",
-      "name": "南電",
+      "code": "2345",
+      "name": "智邦",
       "rank": 19,
-      "group_custom": "ABF載板",
-      "group_official": "電子零組件業",
-      "is_new_entry_top20": false
+      "group_custom": "通信網路",
+      "group_official": "通信網路業",
+      "is_new_entry_top20": true
     },
     {
-      "code": "3081",
-      "name": "聯亞",
+      "code": "2317",
+      "name": "鴻海",
       "rank": 20,
-      "group_custom": "光通訊原料",
-      "group_official": "通信網路業",
+      "group_custom": "伺服器ODM",
+      "group_official": "其他電子業",
       "is_new_entry_top20": true
     }
   ]
