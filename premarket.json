@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "indicators": {
     "tpex_weekly_macd": {
       "status": "ok",
@@ -12,20 +12,20 @@
     "tpex_daily_macd": {
       "status": "ok",
       "state": "紅柱縮短",
-      "days_in_state": 6,
-      "histogram_today": 5.648079360141303,
-      "histogram_prev": 6.72081901460205,
-      "confirmed_days_available": 309
+      "days_in_state": 7,
+      "histogram_today": 5.119100167832126,
+      "histogram_prev": 5.648079360141303,
+      "confirmed_days_available": 310
     },
     "taiex_monthly_ma": {
       "status": "ok",
-      "state": "由升轉降",
-      "days_in_state": 1
+      "state": "持續下降",
+      "days_in_state": 2
     },
     "tpex_monthly_ma": {
       "status": "ok",
-      "state": "由升轉降",
-      "days_in_state": 1
+      "state": "持續下降",
+      "days_in_state": 2
     }
   },
   "top20": [
@@ -46,10 +46,10 @@
       "is_new_entry_top20": false
     },
     {
-      "code": "6213",
-      "name": "聯茂",
+      "code": "3037",
+      "name": "欣興",
       "rank": 3,
-      "group_custom": "CCL",
+      "group_custom": "ABF載板",
       "group_official": "電子零組件業",
       "is_new_entry_top20": false
     },
@@ -62,10 +62,10 @@
       "is_new_entry_top20": false
     },
     {
-      "code": "3661",
-      "name": "世芯-KY",
+      "code": "3105",
+      "name": "穩懋",
       "rank": 5,
-      "group_custom": "IC/IP設計",
+      "group_custom": "光通訊原料",
       "group_official": "半導體業",
       "is_new_entry_top20": false
     },
@@ -78,67 +78,67 @@
       "is_new_entry_top20": false
     },
     {
-      "code": "3443",
-      "name": "創意",
+      "code": "3529",
+      "name": "力旺",
       "rank": 7,
       "group_custom": "IC/IP設計",
       "group_official": "半導體業",
-      "is_new_entry_top20": false
+      "is_new_entry_top20": true
     },
     {
-      "code": "2408",
-      "name": "南亞科",
+      "code": "3661",
+      "name": "世芯-KY",
       "rank": 8,
-      "group_custom": "記憶體",
-      "group_official": "半導體業",
-      "is_new_entry_top20": false
-    },
-    {
-      "code": "2327",
-      "name": "國巨*",
-      "rank": 9,
-      "group_custom": "被動元件",
-      "group_official": "電子零組件業",
-      "is_new_entry_top20": false
-    },
-    {
-      "code": "3105",
-      "name": "穩懋",
-      "rank": 10,
-      "group_custom": "光通訊原料",
+      "group_custom": "IC/IP設計",
       "group_official": "半導體業",
       "is_new_entry_top20": false
     },
     {
       "code": "1303",
       "name": "南亞",
-      "rank": 11,
+      "rank": 9,
       "group_custom": "CCL",
       "group_official": "塑膠工業",
       "is_new_entry_top20": false
     },
     {
-      "code": "6669",
-      "name": "緯穎",
-      "rank": 12,
-      "group_custom": "伺服器ODM",
-      "group_official": "電腦及週邊設備業",
-      "is_new_entry_top20": true
+      "code": "3443",
+      "name": "創意",
+      "rank": 10,
+      "group_custom": "IC/IP設計",
+      "group_official": "半導體業",
+      "is_new_entry_top20": false
     },
     {
-      "code": "3037",
-      "name": "欣興",
-      "rank": 13,
-      "group_custom": "ABF載板",
+      "code": "2327",
+      "name": "國巨*",
+      "rank": 11,
+      "group_custom": "被動元件",
       "group_official": "電子零組件業",
       "is_new_entry_top20": false
     },
     {
-      "code": "7765",
-      "name": "中華資安",
+      "code": "2408",
+      "name": "南亞科",
+      "rank": 12,
+      "group_custom": "記憶體",
+      "group_official": "半導體業",
+      "is_new_entry_top20": false
+    },
+    {
+      "code": "3189",
+      "name": "景碩",
+      "rank": 13,
+      "group_custom": "ABF載板",
+      "group_official": "半導體業",
+      "is_new_entry_top20": true
+    },
+    {
+      "code": "6274",
+      "name": "台燿",
       "rank": 14,
-      "group_custom": "資安",
-      "group_official": "數位雲端",
+      "group_custom": "CCL",
+      "group_official": "電子零組件業",
       "is_new_entry_top20": true
     },
     {
@@ -150,43 +150,43 @@
       "is_new_entry_top20": false
     },
     {
-      "code": "3017",
-      "name": "奇鋐",
-      "rank": 16,
-      "group_custom": "散熱原件",
-      "group_official": "電腦及週邊設備業",
-      "is_new_entry_top20": true
-    },
-    {
       "code": "3711",
       "name": "日月光投控",
-      "rank": 17,
+      "rank": 16,
       "group_custom": "封裝測試",
       "group_official": "半導體業",
       "is_new_entry_top20": false
     },
     {
-      "code": "2303",
-      "name": "聯電",
+      "code": "3017",
+      "name": "奇鋐",
+      "rank": 17,
+      "group_custom": "散熱原件",
+      "group_official": "電腦及週邊設備業",
+      "is_new_entry_top20": false
+    },
+    {
+      "code": "8046",
+      "name": "南電",
       "rank": 18,
-      "group_custom": "晶圓代工",
-      "group_official": "半導體業",
+      "group_custom": "ABF載板",
+      "group_official": "電子零組件業",
       "is_new_entry_top20": true
     },
     {
-      "code": "2345",
-      "name": "智邦",
+      "code": "2355",
+      "name": "敬鵬",
       "rank": 19,
-      "group_custom": "通信網路",
-      "group_official": "通信網路業",
+      "group_custom": null,
+      "group_official": "電子零組件業",
       "is_new_entry_top20": true
     },
     {
-      "code": "2317",
-      "name": "鴻海",
+      "code": "2344",
+      "name": "華邦電",
       "rank": 20,
-      "group_custom": "伺服器ODM",
-      "group_official": "其他電子業",
+      "group_custom": "記憶體",
+      "group_official": "半導體業",
       "is_new_entry_top20": true
     }
   ]
